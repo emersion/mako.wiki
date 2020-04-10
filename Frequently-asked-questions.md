@@ -8,4 +8,4 @@ Not at the moment, see [this issue](https://github.com/emersion/mako/issues/203)
 
 ## I still have more questions!
 
-Make sure to check out the issues, your question may already have an answer! otherwise feel free to open a new one.
+Make sure to check out the issues, your question may already have an answer! Otherwise feel free to ask on IRC.
