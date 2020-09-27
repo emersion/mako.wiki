@@ -14,6 +14,10 @@ Many applications only check at startup whether a notification tool is available
 
 Firefox depends on libnotify to talk to mako, and will fall back to using its own internal notification mechanism if it isn't installed. See [this issue](https://github.com/emersion/mako/issues/126).
 
+## mako is unable to connect to dbus with "permission denied"
+
+Check if AppArmor is interfering. See [this issue](https://github.com/emersion/mako/issues/257).
+
 ## I still have more questions!
 
 Make sure to check out the issues, your question may already have an answer! Otherwise feel free to ask on IRC.
