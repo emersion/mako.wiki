@@ -16,7 +16,7 @@ Firefox depends on libnotify to talk to mako, and will fall back to using its ow
 
 ## mako is unable to connect to dbus with "permission denied"
 
-Check if AppArmor is interfering. See [this issue](https://github.com/emersion/mako/issues/257).
+Check if AppArmor is interfering. See [this issue](https://github.com/emersion/mako/issues/257). Note we will no longer install an apparmor profile by default as of 1.5, so any issues will need to be resolved by your distribution after this version.
 
 ## I still have more questions!
 
