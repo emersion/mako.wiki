@@ -10,3 +10,8 @@
 **Memory**
 ![20220329_22h38m27s_grim](https://user-images.githubusercontent.com/51193876/160759803-df2ddeec-58cd-48c7-9daf-7e2879258607.png)
 
+***
+
+**CPU**
+![20220329_23h06m44s_grim](https://user-images.githubusercontent.com/51193876/160762828-4be15c8d-06cd-4c0b-acf2-48b4931e6ae7.png)
+
