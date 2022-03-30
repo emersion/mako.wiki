@@ -1,17 +1,18 @@
 **Time**
-![20220329_22h38m18s_grim](https://user-images.githubusercontent.com/51193876/160759810-a9215ab5-78e2-4013-893e-d60a7842e838.png)
+![20220329_23h10m53s_grim](https://user-images.githubusercontent.com/51193876/160763311-f3ec0bcd-78ba-4e34-87e1-395d05d7a94c.png)
+
 ***
 
 **Battery**
-![20220329_22h38m00s_grim](https://user-images.githubusercontent.com/51193876/160759820-bec08146-2533-4cc6-8770-5afb9ac71110.png)
+![20220329_23h11m08s_grim](https://user-images.githubusercontent.com/51193876/160763319-7942d5a1-b641-48ff-bfe0-1cadb28c7418.png)
 
 ***
 
 **Memory**
-![20220329_22h38m27s_grim](https://user-images.githubusercontent.com/51193876/160759803-df2ddeec-58cd-48c7-9daf-7e2879258607.png)
+![20220329_23h10m41s_grim](https://user-images.githubusercontent.com/51193876/160763307-c7e23ea2-843f-4c65-be1e-d14d7baa0158.png)
 
 ***
 
 **CPU**
-![20220329_23h06m44s_grim](https://user-images.githubusercontent.com/51193876/160762828-4be15c8d-06cd-4c0b-acf2-48b4931e6ae7.png)
+![20220329_23h10m32s_grim](https://user-images.githubusercontent.com/51193876/160763326-a29b4aba-c431-45b7-bd84-209ca499bf34.png)
 
