@@ -10,9 +10,9 @@ Not at the moment, see [this issue](https://github.com/emersion/mako/issues/203)
 
 Many applications only check at startup whether a notification tool is available, and will need to be restarted if they were running at the time you started mako.
 
-## Firefox notifications are acting like normal windows or otherwise look different
+## Firefox and Thunderbird notifications are acting like normal windows or otherwise look different
 
-Firefox depends on libnotify to talk to mako, and will fall back to using its own internal notification mechanism if it isn't installed. See [this issue](https://github.com/emersion/mako/issues/126).
+Both depend on libnotify to talk to mako, and will fall back to using its own internal notification mechanism if it isn't installed. See [this issue](https://github.com/emersion/mako/issues/126).
 
 ## mako is unable to connect to dbus with "permission denied"
 
