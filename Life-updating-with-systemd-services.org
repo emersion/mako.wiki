@@ -41,7 +41,6 @@ PathModified=/path/to/.config/mako
 
 [Install]
 WantedBy=graphical-session.target
-+begin_src
 #+end_src
 
 Enable those 2 user services:
