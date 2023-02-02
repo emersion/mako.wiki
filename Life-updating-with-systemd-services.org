@@ -2,9 +2,9 @@ If you just installed mako and are changing config file rapidly and manually
 running ~makoctl reload~ and some test ~notify-send~ command here is an example of
 how to automate that process.
 
-Create reload script, that will also send you test notification:
+Create =~/.config/mako/reload.sh= script, that will also send you test
+notification:
 
-#+NAME: ~/.config/mako/reload.sh
 #+begin_src bash
 #!/usr/bin/env sh
 
