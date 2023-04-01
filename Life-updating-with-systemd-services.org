@@ -37,7 +37,7 @@ without it. Also edit /PathModified/ param to match your full path to mako folde
 # ~/.config/systemd/user/mako-watcher.path
 
 [Path]
-PathModified=/path/to/.config/mako
+PathModified=%h/.config/mako/config
 
 [Install]
 WantedBy=graphical-session.target
