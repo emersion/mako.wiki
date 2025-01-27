@@ -13,8 +13,8 @@ _Styling not included_
 - If you change the volume fast enough, you'll get multiple volume notifications on your screen — as in [this issue](https://github.com/emersion/mako/issues/162). Thanks to `history=0` they won't spam your `makoctl history`.
 
 # Requirements
-- Wireplumber as a Pipewire session manager
-- Mako notification daemon
+- Wireplumber as a Pipewire session manager (tested v0.5.6)
+- Mako notification daemon (tested v1.9.0)
 
 # Setup
 ## 1. Create the notifier script
