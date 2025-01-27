@@ -15,6 +15,7 @@ _Styling not included_
 # Requirements
 - Wireplumber as a Pipewire session manager (tested v0.5.6)
 - Mako notification daemon (tested v1.9.0)
+- libnotify (tested v0.8.3)
 
 # Setup
 ## 1. Create the notifier script
