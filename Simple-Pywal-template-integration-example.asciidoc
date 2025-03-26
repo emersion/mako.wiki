@@ -1,11 +1,10 @@
-## Example
- 
-### /home/USER/.config/mako/config
+## /home/USER/.config/mako/config
 ```
 include=/home/USER/.config/mako/colors
 ```
 
-### /home/USER/.config/mako/colors colors -> /home/USER/.cache/wal/mako
+## /home/USER/.config/mako/colors 
+### link: colors -> /home/USER/.cache/wal/mako
 ```
 # Colors
 background-color=#rrggbb
@@ -18,7 +17,7 @@ border-color=#rrggbb
 ```
 
 ***
-### /home/USER/.config/wal/templates/mako
+## /home/USER/.config/wal/templates/mako
 ```
 # Colors
 background-color={background}
@@ -31,4 +30,4 @@ border-color={color2}
 ```
 
 ***
-### makoctl reload
+## makoctl reload
