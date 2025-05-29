@@ -9,9 +9,6 @@ _Styling not included_
 - Bypasses the do-not-disturb mode.
 - Shows a progress bar along with the percentage
 
-# Caveats
-- If you change the volume fast enough, you'll get multiple volume notifications on your screen — as in [this issue](https://github.com/emersion/mako/issues/162). Thanks to `history=0` they won't spam your `makoctl history`.
-
 # Requirements
 - Wireplumber as a Pipewire session manager (tested v0.5.6)
 - Mako notification daemon (tested v1.9.0)
@@ -55,6 +52,14 @@ Put this section in your `~/.config/mako/config`.
 layer=overlay
 history=0
 anchor=top-center
+# Group all volume notifications together
+group-by=app-name
+# Hide the group-index
+format=<b>%s</b>\n%b
+
+[app-name=volume group-index=0]
+# Only show last notification
+invisible=0
 ```
 
 Choose a dedicated area of your screen for such notifications (e.g. `anchor=top-center`).
