@@ -69,7 +69,11 @@ If you have a do-not-disturb mode configured, this will ensure that volume notif
 [mode=do-not-disturb]
 invisible=1
 
-[mode=do-not-disturb app-name=wp-vol]
+# ... the [app-name=wp-vol] section from earlier should be placed after the do-not-disturb definition,
+# so it can override it
+
+[app-name=volume grouped=false]
+# Force initial volume notification to be visible
 invisible=0
 ```
 
