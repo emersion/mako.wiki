@@ -25,7 +25,7 @@ volume=$(wpctl get-volume @DEFAULT_AUDIO_SINK@)
 volume=$(echo "$volume" | awk '{print $2}')
 volume=$(echo "( $volume * 100 ) / 1" | bc)
 
-notify-send -t 1000 -a 'wp-vol' -h int:value:$volume "Volume: ${volume}%"
+notify-send -t 1000 -a 'wp-vol' -h string:x-canonical-private-synchronous:volume -h int:value:$volume "Volume: ${volume}%"
 ```
 
 Save this file in your `PATH` (e.g. `~/.local/bin`) as `wp-vol`, and make it executable.
