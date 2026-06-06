@@ -24,7 +24,7 @@ _Styling not included_
 volume=$(wpctl get-volume @DEFAULT_AUDIO_SINK@)
 
 # Check for mute state
-if [[ "$volume" == *"[MUTED]" ]]; then
+if [ "$volume" = *"[MUTED]" ]; then
 	text="Muted"
 else
 	text="Volume:"
