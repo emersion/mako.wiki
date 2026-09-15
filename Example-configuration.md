@@ -151,6 +151,7 @@ history=1
 # Set notification format string to format. See FORMAT SPECIFIERS for more
 # information. To change this for grouped notifications, set it within a grouped
 # criteria.
+#
 # Default when grouped: (%g) <b>%s</b>\n%b
 format=<b>%s</b>\n%b
 
@@ -176,6 +177,7 @@ max-visible=5
 
 # Show notifications on the specified output. If empty, notifications will
 # appear on the focused output.
+#
 # Requires the compositor to support the Wayland protocol xdg-output-unstable-v1
 # version 2.
 output=""
@@ -192,6 +194,7 @@ layer=top
 anchor=top-right
 ```
 </details>
+
 <details>
   <summary>Example configuration</summary>
 
