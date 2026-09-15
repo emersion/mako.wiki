@@ -26,6 +26,7 @@ sort=-time
 
 # Includes a config at the specified path. The path must be absolute or
 # otherwise start with ~/.
+#
 # mako can't parse option 'include=none' (default in the man page) currently.
 #include=none
 
