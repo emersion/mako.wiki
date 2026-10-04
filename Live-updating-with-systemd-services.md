@@ -43,11 +43,10 @@ PathModified=%h/.config/mako/config
 WantedBy=graphical-session.target
 ```
 
-Enable those 2 user services:
+Start those 2 user services:
 
 ```console
-systemctl --user enable --now mako-watcher.service
-systemctl --user enable --now mako-watcher.path
+systemctl --user start mako-watcher.service mako-watcher.path
 ```
 
 Now whenever you edit any file in `~/.config/mako` mako will reload its config and send you a test notification.
